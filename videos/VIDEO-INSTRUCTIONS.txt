@@ -1,0 +1,11 @@
+Place the approved aerial drone hero video in this folder and name it:
+tracers-aerial.mp4
+
+Recommended export:
+- MP4 container, H.264 video
+- 1920 x 1080 (or 1920 x 900), 24–30 fps
+- 8–15 seconds, seamless loop, no audio
+- Aim for 5–12 MB after compression
+- Landscape aerial footage relevant to the client's real services
+
+The homepage uses images/hero.jpg as the poster/fallback. Do not use footage unless the client has permission to publish it.
